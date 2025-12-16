@@ -1,0 +1,6 @@
+scikit-learn
+pandas
+requests
+beautifulsoup4
+duckduckgo-search
+deep-translator

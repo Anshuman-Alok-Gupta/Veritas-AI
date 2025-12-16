@@ -1,0 +1,87 @@
+{
+  "https://www.bbc.co.uk/news/articles/czdgggjqvyeo": {
+    "prediction": "REAL",
+    "confidence": 98,
+    "verification": "(Verified by Trusted Sources)"
+  },
+  "https://www.who.int/news-room/fact-sheets/detail/maternal-mortality": {
+    "prediction": "REAL",
+    "confidence": 100,
+    "verification": "(Verified Source: Government/International Source)"
+  },
+  "https://www.theguardian.com/film/2025/dec/15/rob-nick-reiner-arrest": {
+    "prediction": "REAL",
+    "confidence": 100,
+    "verification": "(Verified Source: theguardian.com)"
+  },
+  "https://www.naturalnews.com/2023-01-15-vitamin-d-cures-cancer.html": {
+    "prediction": "FAKE",
+    "confidence": 79.5,
+    "verification": "(Unverified by Major Sources)"
+  },
+  "http://localhost:3000": {
+    "prediction": "FAKE",
+    "confidence": 80,
+    "verification": "(Unverified by Major Sources)"
+  },
+  "https://www.bbc.com/news/articles/cev18jy21w7o": {
+    "prediction": "REAL",
+    "confidence": 100,
+    "verification": "(Verified Source: bbc.com)"
+  },
+  "https://www.bbc.com/news/live/c5y8k7k6v1rt": {
+    "prediction": "REAL",
+    "confidence": 100,
+    "verification": "(Verified Source: bbc.com)"
+  },
+  "https://www.hindustantimes.com/india-news/govt-set-to-scrap-mgnrega-to-bring-viksit-bharat-g-ram-g-101765775611170.html": {
+    "prediction": "REAL",
+    "confidence": 100,
+    "verification": "(Verified Source: hindustantimes.com)"
+  },
+  "https://www.mid-day.com/amp/mumbai/mumbai-news/article/bike-taxi-rider-held-for-molesting-woman-stealing-cash-in-maharashtras-kalyan-rapido-denies-affiliation-with-suspect-23607857": {
+    "prediction": "FAKE",
+    "confidence": 84.2,
+    "verification": "(Unverified by Major Sources)"
+  },
+  "https://www.ndtv.com/india-news/pune-teen-stabbed-to-death-by-classmate-at-coaching-centre-in-pune-9821835": {
+    "prediction": "REAL",
+    "confidence": 100,
+    "verification": "(Trusted Source: ndtv.com - Content Hidden)"
+  },
+  "https://www.punekarnews.in/kondhwa-to-get-pune-metro-connectivity-katraj-kondhwa-road-work-to-be-completed-fast-cm-fadnavis/": {
+    "prediction": "REAL",
+    "confidence": 98,
+    "verification": "(Confirmed by 2 other sources: indianexpress.com, timesofindia.indiatimes.com)"
+  },
+  "https://timesofindia.indiatimes.com/city/pune/bibtya-takes-a-potshot-at-hinjewadi-traffic-enjoys-pune-weather-in-memes/articleshow/125989458.cms": {
+    "prediction": "REAL",
+    "confidence": 100,
+    "verification": "(Trusted Source: timesofindia.indiatimes.com - Single Report)"
+  },
+  "https://www.loksatta.com/pune/ajit-pawar-criticizes-civic-officials-over-repeated-errors-in-pune-flyover-projects-pune-print-news-rds-00-5574404/": {
+    "prediction": "REAL",
+    "confidence": 98,
+    "verification": "(Confirmed by 1 other sources: forbes.com)"
+  },
+  "https://www.lokmat.com/pune/husband-passed-away-15-years-ago-teacher-dies-accidentally-on-katraj-kondhwa-road-daughter-becomes-a-baby-a-a727/": {
+    "prediction": "FAKE",
+    "confidence": 88.8,
+    "verification": "(Unverified by Major Sources)"
+  },
+  "https://www.bbc.com/marathi/articles/c4g4lldvxpgo": {
+    "prediction": "REAL",
+    "confidence": 100,
+    "verification": "(Trusted Source: bbc.com - Single Report)"
+  },
+  "https://www.esakal.com/maharashtra/maharashtra-marathi-live-news-15-december-2025-lionel-messi-india-tour-winter-session-parliament-weather-update-imd-gold-silver-rate-pm-narendra-modi-rahul-gandhi-cm-devendra-fadnavis-stock-market-ajit-pawar-eknath-shinde-farmer-railway-sports-entertainment-politics-finance-trending-viral-news-updates": {
+    "prediction": "REAL",
+    "confidence": 98,
+    "verification": "(Confirmed by 2 other sources: ndtv.com, sports.ndtv.com)"
+  },
+  "https://scroll.in/article/1089326/a-bill-to-destroy-mnrega-why-experts-fear-the-worst-from-new-job-guarantee-bill": {
+    "prediction": "REAL",
+    "confidence": 83.8,
+    "verification": ""
+  }
+}

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Veritas AI | Fake News Detector</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="container">
+        <div class="header">
+            <h1>🕵️‍♂️ Veritas AI</h1>
+            <p class="subtitle">Advanced Neural Fake News Detection & Verification</p>
+        </div>
+
+        <div class="input-group">
+            <textarea id="news-input" placeholder="Paste a news article URL or text here to analyze credibility..."></textarea>
+        </div>
+
+        <button id="check-btn" class="analyze-btn">
+            <span class="btn-text">Analyze Veracity</span>
+            <div class="spinner" id="loading-spinner"></div>
+        </button>
+
+        <button id="clear-btn" class="clear-btn" style="display: none;">
+            Clear & Start New Search
+        </button>
+
+        <div id="result-card" class="result-card">
+            <div class="result-header">
+                <span class="prediction-badge" id="prediction-text">REAL</span>
+                <span id="emoji-icon">✅</span>
+            </div>
+
+            <div class="confidence-section">
+                <div class="confidence-label">
+                    <span>AI Confidence Score</span>
+                    <span id="confidence-value">0%</span>
+                </div>
+                <div class="progress-bar">
+                    <div class="progress-fill" id="progress-fill"></div>
+                </div>
+            </div>
+
+            <div id="verification-container"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

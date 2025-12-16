@@ -1,0 +1,213 @@
+:root {
+    --primary: #3b82f6;       /* Bright Blue */
+    --primary-hover: #2563eb; 
+    --success: #10b981;       /* Emerald Green */
+    --danger: #ef4444;        /* Bright Red */
+    --bg: #0f172a;            /* Deep Midnight Blue (Background) */
+    --card-bg: #1e293b;       /* Lighter Slate (Card) */
+    --input-bg: #334155;      /* Dark Input Field */
+    --text: #f8fafc;          /* Almost White */
+    --text-muted: #94a3b8;    /* Light Grey */
+    --border: #475569;        /* Border Color */
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: var(--bg);
+    color: var(--text);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.container {
+    background: var(--card-bg);
+    width: 100%;
+    max-width: 600px;
+    padding: 2.5rem;
+    border-radius: 20px;
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.3), 0 8px 10px -6px rgba(0, 0, 0, 0.3);
+    text-align: center;
+    border: 1px solid var(--border);
+}
+
+h1 {
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+    color: var(--text);
+    letter-spacing: -0.5px;
+}
+
+.subtitle {
+    color: var(--text-muted);
+    margin-bottom: 2rem;
+    font-size: 1rem;
+}
+
+/* Input Area */
+.input-group {
+    position: relative;
+    margin-bottom: 1.5rem;
+}
+
+textarea {
+    width: 100%;
+    height: 120px;
+    padding: 1rem;
+    background-color: var(--input-bg);
+    border: 2px solid var(--border);
+    color: var(--text);
+    border-radius: 12px;
+    font-family: inherit;
+    font-size: 1rem;
+    resize: none;
+    transition: all 0.2s;
+}
+
+textarea:focus {
+    outline: none;
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.2);
+}
+
+textarea::placeholder {
+    color: var(--text-muted);
+}
+
+/* --- BUTTON STYLES --- */
+
+.analyze-btn, .clear-btn {
+    width: 100%; /* Full width */
+    padding: 1rem;
+    border-radius: 12px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    border: none; /* No border for solid buttons */
+    color: white; /* Text is always white */
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.2); /* Same 3D pop */
+}
+
+/* 1. Analyze Button (Bright Blue) */
+.analyze-btn {
+    background-color: var(--primary);
+}
+.analyze-btn:hover {
+    background-color: var(--primary-hover);
+    transform: translateY(-1px); /* Subtle lift on hover */
+}
+.analyze-btn:active {
+    transform: scale(0.98); /* Click press effect */
+}
+
+/* 2. Clear Button (Solid Slate Grey) */
+.clear-btn {
+    background-color: #334155; /* Matches input field background but lighter */
+}
+
+.clear-btn:hover {
+    background-color: #475569; /* Lighter grey on hover */
+    transform: translateY(-1px);
+}
+
+.clear-btn:active {
+    transform: scale(0.98);
+}
+
+/* Result Card */
+.result-card {
+    margin-top: 2rem;
+    padding: 1.5rem;
+    border-radius: 12px;
+    background-color: #0f172a; /* Darker inner card */
+    display: none;
+    text-align: left;
+    border: 1px solid var(--border);
+    border-left: 5px solid transparent;
+    animation: slideUp 0.3s ease-out;
+}
+
+@keyframes slideUp {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.result-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1rem;
+}
+
+.prediction-badge {
+    font-size: 1.25rem;
+    font-weight: 800;
+    text-transform: uppercase;
+}
+
+.confidence-section {
+    margin-bottom: 1rem;
+}
+
+.confidence-label {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.875rem;
+    color: var(--text-muted);
+    margin-bottom: 0.5rem;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 8px;
+    background-color: var(--input-bg);
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    height: 100%;
+    width: 0%;
+    border-radius: 4px;
+    transition: width 1s ease-out;
+}
+
+/* Verification Badge */
+.verification-box {
+    margin-top: 1rem;
+    padding: 0.75rem;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+/* Spinner */
+.spinner {
+    width: 20px;
+    height: 20px;
+    border: 3px solid rgba(255, 255, 255, 0.3);
+    border-radius: 50%;
+    border-top-color: white;
+    animation: spin 1s ease-in-out infinite;
+    display: none;
+}
+
+@keyframes spin {
+    to { transform: rotate(360deg); }
+}

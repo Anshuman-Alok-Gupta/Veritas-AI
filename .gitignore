@@ -1,0 +1,6 @@
+node_modules/
+__pycache__/
+*.csv
+Fake.csv
+True.csv
+WELFake_dataset.csv
